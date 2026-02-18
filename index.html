@@ -4,7 +4,137 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Logos</title>
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+  <header class="mobile-header">
+    <button type="button" class="mobile-header__btn js-menu-toggle" aria-label="Menu">
+      <img src="assets/menu.svg" alt="" width="24" height="24">
+    </button>
+    <h1 class="mobile-header__title">Logos</h1>
+    <button type="button" class="mobile-header__btn" aria-label="Profile">
+      <img src="assets/profile-white.svg" alt="" width="24" height="24">
+    </button>
+  </header>
+  <div class="sidebar-overlay" aria-hidden="true"></div>
+  <aside class="sidebar">
+    <button type="button" class="sidebar__close js-sidebar-close" aria-label="Close menu">
+      <img src="assets/close.svg" alt="" width="24" height="24">
+    </button>
+    <div class="sidebar__title">Logos</div>
+    <nav class="sidebar__nav">
+      <button type="button" class="sidebar__btn">Communicate</button>
+      <button type="button" class="sidebar__btn">Schedule</button>
+      <button type="button" class="sidebar__btn">Grades</button>
+      <button type="button" class="sidebar__btn">Attendance</button>
+      <button type="button" class="sidebar__btn">Counseling</button>
+      <button type="button" class="sidebar__btn">Alerts</button>
+      <button type="button" class="sidebar__btn">Transcript</button>
+      <button type="button" class="sidebar__btn">Re-Enroll</button>
+      <button type="button" class="sidebar__btn sidebar__btn--active">Billing</button>
+      <button type="button" class="sidebar__btn">Service Hours</button>
+    </nav>
+  </aside>
+  <main class="main">
+    <div class="main__inner">
+      <header class="main__header">
+        <div class="tabs">
+          <button type="button" class="tabs__btn tabs__btn--active" data-tab="balance">Balance</button>
+          <button type="button" class="tabs__btn" data-tab="statements">Statements</button>
+          <button type="button" class="tabs__btn" data-tab="autopay">AutoPay</button>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="header-actions__btn">
+            <img class="header-actions__icon" src="assets/print.svg" alt="" width="24" height="24">
+            <span class="header-actions__label">Print</span>
+          </button>
+          <button type="button" class="header-actions__btn">
+            <img class="header-actions__icon" src="assets/profile.svg" alt="" width="24" height="24">
+            <span class="header-actions__label">Bartholemew</span>
+          </button>
+        </div>
+      </header>
+      <h1 class="main__title">Balance</h1>
+      <div class="main__content">
+        <section class="balances-section">
+          <div class="balances-card">
+            <h2 class="balances-card__title">Total Outstanding Balances</h2>
+            <div class="balances-list">
+              <div class="balance-row">
+                <span class="balance-row__name">Enrollment/ Registration Fees</span>
+                <span class="balance-row__value balance-row__value--zero">$0.00</span>
+              </div>
+              <div class="balance-row">
+                <span class="balance-row__name">Field Trips 6th Grade</span>
+                <span class="balance-row__value balance-row__value--zero">$0.00</span>
+              </div>
+              <div class="balance-row">
+                <span class="balance-row__name">Friday School</span>
+                <span class="balance-row__value balance-row__value--positive">$1,602.00</span>
+              </div>
+              <div class="balance-row">
+                <span class="balance-row__name">Sports Fee Football</span>
+                <span class="balance-row__value balance-row__value--zero">$0.00</span>
+              </div>
+              <div class="balance-row">
+                <span class="balance-row__name">Tuition</span>
+                <span class="balance-row__value balance-row__value--positive">$5,768.00</span>
+              </div>
+              <div class="balance-row">
+                <span class="balance-row__name">Sports Fees</span>
+                <span class="balance-row__value balance-row__value--zero">$0.00</span>
+              </div>
+              <div class="balance-row">
+                <span class="balance-row__name">Friday School Payment</span>
+                <span class="balance-row__value balance-row__value--negative">-$930.00</span>
+              </div>
+              <div class="balance-row">
+                <span class="balance-row__name">Multi-Child Discount</span>
+                <span class="balance-row__value balance-row__value--negative">-$489.50</span>
+              </div>
+              <div class="balance-row">
+                <span class="balance-row__name">Registration Fees</span>
+                <span class="balance-row__value balance-row__value--zero">$0.00</span>
+              </div>
+              <div class="balance-row">
+                <span class="balance-row__name">Tuition Payment</span>
+                <span class="balance-row__value balance-row__value--negative">-$4,405.50</span>
+              </div>
+            </div>
+          </div>
+          <div class="balances-card">
+            <h2 class="balances-card__title">Summary</h2>
+            <div class="balances-list">
+              <div class="balance-row">
+                <span class="balance-row__name">Statement Balance</span>
+                <span class="balance-row__value balance-row__value--positive">$1,545.00</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="content__right">
+          <div class="summary-block">
+            <div class="summary-block__row summary-block__balances">
+              <div class="balance-card">
+                <div class="balance-card__title">Total Balance</div>
+                <div class="balance-card__amount">$1,545.00</div>
+                <div class="balance-card__due"></div>
+              </div>
+              <div class="balance-card">
+                <div class="balance-card__title">Remaining Balance</div>
+                <div class="balance-card__amount">$1,545.00</div>
+                <div class="balance-card__due">Payment Due: 06/05/2024</div>
+              </div>
+            </div>
+            <div class="summary-block__row summary-block__cta">
+              <p class="summary-block__cta-text">If you are making a one time payment for something, please add a note.</p>
+              <button type="button" class="summary-block__cta-btn">Go to Payment</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="js/main.js"></script>
 </body>
 </html>
